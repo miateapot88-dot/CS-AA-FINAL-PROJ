@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #050b16;
+  color: #eef6f8;
+}
+
+header {
+  background: #0097A7;
+  color: white;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #006875;
+  box-shadow: 0 0 14px rgba(0, 151, 167, 0.6);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header img {
+  height: 42px;
+  width: 42px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 2px solid #006875;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  position: relative;
+  transition: 0.15s;
+}
+
+nav a:hover {
+  color: #c7f5ff;
+  transform: translateY(-1px);
+}
+
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 28px 24px 36px;
+  background: #0b1728;
+  border-radius: 18px;
+  border: 2px solid #0097A7;
+  box-shadow: 0 0 22px rgba(0, 151, 167, 0.4);
+  font-size: 17px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 22px;
+}
+
+h2 {
+  margin-top: 26px;
+  margin-bottom: 10px;
+  color: #7ce4f1;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  text-align: left;
+  padding-left: 10px;
+  border-left: 4px solid #0097A7;
+}
+
+p {
+  margin: 18px auto;
+  width: 90%;
+  text-align: justify;
+}
+
+.blue-box {
+  background: #0097A7;
+  color: #ffffff;
+  padding: 20px;
+  margin: 16px auto;
+  width: 90%;
+  max-width: 850px;
+  border-radius: 15px;
+  font-size: 18px;
+  box-shadow: 0 0 18px rgba(0, 151, 167, 0.6);
+  transition: 0.15s;
+}
+
+.blue-box:hover {
+  transform: scale(1.01);
+}
+
+.stats {
+  margin: 25px auto;
+  width: 90%;
+  max-width: 850px;
+}
+
+.stats table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #050b16;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th,
+td {
+  border: 1px solid #0097A7;
+  padding: 10px;
+  text-align: center;
+  color: #e5f8ff;
+}
+
+th {
+  background: #0097A7;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-size: 13px;
+}
+
+tr:nth-child(even) td {
+  background: #081222;
+}
+
+img.TrashPicking {
+  width: 90%;
+  max-width: 600px;
+  margin: 24px auto 10px;
+  display: block;
+  border-radius: 12px;
+  border: 3px solid #0097A7;
+  box-shadow: 0 0 20px rgba(0, 151, 167, 0.7);
+}
+
+a {
+  color: #7ce4f1;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
